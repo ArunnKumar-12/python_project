@@ -32,4 +32,4 @@ if st.button("Calculate"):
             
            
 #Website link           
-https://stu-attendance-percentage.streamlit.app/
+#https://stu-attendance-percentage.streamlit.app/
